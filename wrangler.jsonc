@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gtm-bridge",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  // Created for you on deploy: the database for leads, signals and your encrypted keys, and the sign-in store.
+  "d1_databases": [{ "binding": "DB", "database_name": "gtm-bridge" }],
+  "kv_namespaces": [{ "binding": "OAUTH_KV" }],
+  // The engine wakes every minute: runs due signals, sends queued steps inside safe limits, finishes enrichment jobs.
+  "triggers": { "crons": ["* * * * *"] }
+}

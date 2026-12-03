@@ -1,0 +1,13 @@
+{
+  "name": "gtm-bridge",
+  "version": "1.5.1",
+  "private": true,
+  "description": "The engine for GTM Agent OS: runs signals, holds your API keys encrypted, and sends inside safe limits. One copy per company, in your own Cloudflare account.",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
