@@ -8,7 +8,7 @@ One copy per company. Nothing is shared with anyone else: not your keys, not you
 
 You need a free Cloudflare account and a free GitHub account.
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](DEPLOY_URL)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/seguelaCedric/gtm-bridge)
 
 1. Press the button. Cloudflare copies this project into your GitHub, creates its database and storage, and deploys it.
 2. When it asks for **SETUP_CODE**, type a code only you know (at least 6 characters). If it does not ask, add it afterwards: Cloudflare, Workers, `gtm-bridge`, Settings, Variables and Secrets, add a secret named `SETUP_CODE`.
